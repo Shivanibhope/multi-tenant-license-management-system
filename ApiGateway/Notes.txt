@@ -1,0 +1,2 @@
+﻿  Gateway routes request to LicenseService. 
+  https://localhost:7000/licenses
